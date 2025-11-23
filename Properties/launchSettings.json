@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "SmartAI_Function": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7168",
+      "launchBrowser": false
+    }
+  }
+}
